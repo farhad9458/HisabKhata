@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
+import FontSettings from './FontSettings';
 import {
   LayoutDashboard,
   ArrowLeftRight,
@@ -1326,6 +1327,7 @@ export default function App() {
       <footer className="mt-8 pb-6 text-center text-xs text-slate-500 dark:text-slate-400">
   Developed by <span className="font-semibold text-emerald-600 dark:text-emerald-400">Farhad</span>
 </footer>
+      <FontSettings />
     </div>
   );
 }
