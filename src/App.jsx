@@ -1323,6 +1323,9 @@ export default function App() {
           </div>
         </div>
       )}
+      <footer className="mt-8 pb-6 text-center text-xs text-slate-500 dark:text-slate-400">
+  Developed by <span className="font-semibold text-emerald-600 dark:text-emerald-400">Farhad</span>
+</footer>
     </div>
   );
 }
