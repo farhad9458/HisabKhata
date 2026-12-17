@@ -1,0 +1,18 @@
+{
+  "name": "HisabKhata - দৈনিক আয়-ব্যয় হিসাব",
+  "short_name": "HisabKhata",
+  "description": "দৈনিক আয়-ব্যয় হিসাব রাখার সহজ ও আধুনিক বাংলা অ্যাপ",
+  "start_url": "/HisabKhata/",
+  "scope": "/HisabKhata/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "/HisabKhata/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
