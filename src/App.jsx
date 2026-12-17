@@ -138,8 +138,7 @@ const buildMimeEmail = ({ to, subject, body, filename, jsonContent }) => {
     '',
     encodedJson,
     `--${boundary}--`,
-  ].join('
-');
+    ].join('\r\n');
   return toBase64Url(message);
 };
 
@@ -394,8 +393,7 @@ export default function App() {
       `"${(t.note || '').replace(/"/g, '""')}"`,
     ]);
     const csvContent =
-      '﻿' + [headers.join(','), ...rows.map((r) => r.join(','))].join('
-');
+    '\uFEFF' + [headers.join(','), ...rows.map((r) => r.join(','))].join('\n');
     const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
